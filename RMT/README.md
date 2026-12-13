@@ -40,7 +40,7 @@ Minimum supported platform: **SLES 15 SP6**.
 ## Installation
 
 ```
-curl -O https://https://github.com/josephoaks/SUSE/tree/main/RMT/rmt_menu.py      # or scp it to the RMT host
+curl -O https://github.com/josephoaks/SUSE/tree/main/RMT/rmt_menu.py      # or scp it to the RMT host
 chmod +x rmt_menu.py
 ```
 
